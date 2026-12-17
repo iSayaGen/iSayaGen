@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <img src="assets/banner-light.svg" width="846" alt="iSayaGen in front of falling code letters">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/globe-dark.svg">
+    <img src="assets/globe-light.svg" width="846" alt="iSayaGen and a list of projects, next to a glowing, slowly turning globe. The project that faces you lights up in its own colour">
   </picture>
 </p>
 
